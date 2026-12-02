@@ -3,3 +3,5 @@
 
 * @justworkshr/security
 *Dockerfile* @justworkshr/security @justworkshr/infra
+
+.github/ @justworkshr/security @justworkshr/infra @justworkshr/dev-ex
